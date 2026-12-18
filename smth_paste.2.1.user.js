@@ -3,10 +3,11 @@
 // @namespace    http://tampermonkey.net/
 // @version      2.6
 // @description  发帖页已不再加载 Plupload。Ctrl+V 后直接上传，并刷新附件列表
-// @author       You
+// @author       z16166
 // @match        *://www.newsmth.net/nForum/*
 // @match        *://*.mysmth.net/nForum/*
 // @grant        none
+// @license MIT
 // ==/UserScript==
 
 (function() {
